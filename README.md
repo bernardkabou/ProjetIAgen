@@ -179,7 +179,7 @@ Réponse attendue:
 - **[CONTRIBUTING.md](CONTRIBUTING.md)** - 🤝 Normes du projet
 - **[PRODUCT.md](PRODUCT.md)** - 📋 Spécifications
 
----
+----
 
 ## 🧪 Tests
 
