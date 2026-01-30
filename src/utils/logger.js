@@ -1,4 +1,4 @@
-import { config } from '../config/config.js'
+import { config } from '../../config/config.js'
 
 /**
  * Logger simple pour l'application

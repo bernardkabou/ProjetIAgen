@@ -1,6 +1,10 @@
-# 📚 Librairie Web - API REST
+# 📚 Librairie Web - Application Complète
 
-Application web complète de gestion d'une librairie moderne avec **Node.js**, **Express** et **MongoDB**.
+Application web complète de gestion d'une librairie moderne avec:
+- **Backend**: Node.js + Express + MongoDB
+- **Frontend**: Vue.js + Vite + Pinia
+
+> ⚡ **Démarrage rapide**: Voir [QUICKSTART.md](QUICKSTART.md)
 
 ## 🎯 Fonctionnalités
 
@@ -22,9 +26,57 @@ Application web complète de gestion d'une librairie moderne avec **Node.js**, *
 - ✅ Recherche textuelle
 - ✅ Gestion des statuts
 
+### 🖥️ Interface Web
+- ✅ Frontend Vue.js moderne et responsive
+- ✅ Gestion d'état avec Pinia
+- ✅ Communication en temps réel avec le backend
+- ✅ Design intuitif et agréable
+
 ---
 
-## 🚀 Installation
+## 🏗️ Architecture
+
+```
+Frontend (Vue.js + Vite)       Backend (Express)          Database (MongoDB)
+├── Pages                      ├── Controllers             ├── Books
+│   ├── BooksPage              ├── Services                ├── Orders
+│   ├── OrdersPage             ├── Routes                  └── Events
+│   └── EventsPage             └── Models
+└── Stores (Pinia)
+    ├── bookStore
+    ├── orderStore
+    └── eventStore
+```
+
+---
+
+## ⚡ Démarrage Rapide
+
+### 5 minutes pour avoir l'app en marche!
+
+```bash
+# Terminal 1: MongoDB
+mongod
+
+# Terminal 2: Backend
+cd /mnt/c/Users/ndiay/OneDrive/Bureau/Cours/Projetiagen
+npm install
+npm run seed   # Ajouter les données de démo
+npm run dev    # Démarrer le backend
+
+# Terminal 3: Frontend
+cd /mnt/c/Users/ndiay/OneDrive/Bureau/Cours/Projetiagen/frontend/frontend
+npm install
+npm run dev    # Démarrer le frontend
+
+# Ouvrir: http://localhost:5173
+```
+
+**Pour plus de détails**: [QUICKSTART.md](QUICKSTART.md)
+
+---
+
+## 📦 Installation Complète
 
 ### Prérequis
 
@@ -34,7 +86,7 @@ Application web complète de gestion d'une librairie moderne avec **Node.js**, *
 
 ### Étapes d'installation
 
-#### 1. Cloner et accéder au projet
+#### 1. Accéder au projet
 
 ```bash
 cd Projetiagen
@@ -43,7 +95,13 @@ cd Projetiagen
 #### 2. Installer les dépendances
 
 ```bash
+# Backend
 npm install
+
+# Frontend
+cd frontend/frontend
+npm install
+cd ../..
 ```
 
 #### 3. Configurer les variables d'environnement
@@ -102,6 +160,24 @@ Réponse attendue:
   "timestamp": "2026-01-28T10:30:00.000Z"
 }
 ```
+
+---
+
+## 📚 Documentation
+
+### Pour bien commencer
+- **[QUICKSTART.md](QUICKSTART.md)** - ⚡ Démarrage en 5 minutes
+- **[PROJECT_SUMMARY.md](PROJECT_SUMMARY.md)** - ✨ Résumé complet du projet
+- **[PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md)** - 📂 Structure et organisation
+
+### Pour développer
+- **[ARCHITECTURE.md](ARCHITECTURE.md)** - 🏗️ Architecture technique
+- **[FRONTEND_BACKEND_GUIDE.md](FRONTEND_BACKEND_GUIDE.md)** - 🔄 Communication F-B
+- **[frontend/frontend/README_FRONTEND.md](frontend/frontend/README_FRONTEND.md)** - 🖥️ Frontend Vue.js
+
+### Pour contribuer
+- **[CONTRIBUTING.md](CONTRIBUTING.md)** - 🤝 Normes du projet
+- **[PRODUCT.md](PRODUCT.md)** - 📋 Spécifications
 
 ---
 
